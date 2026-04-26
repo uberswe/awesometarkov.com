@@ -76,7 +76,7 @@ Weapon modification tools and meta loadout guides.
 
 Manage Tarkov's 260+ quests with these tracking tools.
 
-- [TarkovTracker.io](https://tarkovtracker.io) - Comprehensive quest and hideout tracking
+- [TarkovTracker.org](https://tarkovtracker.org) - Comprehensive quest and hideout tracking
 - [TarkovKappaTracker](https://tarkovkappatracker.com) - Kappa container progress tracking
 - [TarkovBuddy](https://tarkovbuddy.org) - Free quest tracking with cloud sync
 - [TarkovMonitor](https://github.com/TarkovMonitor/TarkovMonitor) - Auto-updates from game logs
@@ -114,7 +114,7 @@ Companion apps for on-the-go and second-screen use.
 Build tools with these APIs and open-source projects.
 
 - [tarkov.dev GraphQL API](https://api.tarkov.dev) - Community's primary free data source
-- [TarkovTracker API](https://tarkovtracker.io/api) - Personal progress integration
+- [TarkovTracker API](https://tarkovtracker.org/api) - Personal progress integration
 - [The Hideout GitHub](https://github.com/the-hideout) - tarkov.dev ecosystem maintenance
 - [RatScanner GitHub](https://github.com/RatScanner) - OCR utilities and RatStash library
 

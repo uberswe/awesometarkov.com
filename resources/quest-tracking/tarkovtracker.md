@@ -1,6 +1,6 @@
 # TarkovTracker
 
-**Website:** [https://tarkovtracker.io](https://tarkovtracker.io)
+**Website:** [https://tarkovtracker.org](https://tarkovtracker.org)
 
 **Category:** Quest Tracking > Task Trackers
 

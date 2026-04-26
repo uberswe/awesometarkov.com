@@ -1,6 +1,6 @@
 # TarkovTracker API
 
-**Website:** [https://tarkovtracker.io/api](https://tarkovtracker.io/api)
+**Website:** [https://tarkovtracker.org/api](https://tarkovtracker.org/api)
 
 **Category:** APIs & Developer Resources > Progress Tracking
 
