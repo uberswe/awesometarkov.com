@@ -21,7 +21,7 @@ spec:
         - name: ghcr-pull-secret
       containers:
         - name: web
-          image: ghcr.io/uberswe/awesometarkov.com:develop-77641d5
+          image: ghcr.io/uberswe/awesometarkov.com:develop-0e0eef8
           ports:
             - containerPort: 8080
           envFrom:
