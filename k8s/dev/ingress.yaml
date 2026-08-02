@@ -8,7 +8,7 @@ spec:
     - websecure
   routes:
     - kind: Rule
-      match: Host(`awesometarkov-com.9m.se`)
+      match: Host(`dev.awesometarkov.com`)
       services:
         - name: web
           port: 80

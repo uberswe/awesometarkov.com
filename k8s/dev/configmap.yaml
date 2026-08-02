@@ -5,4 +5,4 @@ metadata:
   namespace: awesometarkov-com-dev
 data:
   ENV: "development"
-  BASE_URL: "https://awesometarkov-com.9m.se"
+  BASE_URL: "https://dev.awesometarkov.com"

@@ -9,4 +9,4 @@ spec:
     name: letsencrypt-production
     kind: ClusterIssuer
   dnsNames:
-    - awesometarkov-com.9m.se
+    - dev.awesometarkov.com
